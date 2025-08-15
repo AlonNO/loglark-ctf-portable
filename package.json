@@ -1,0 +1,16 @@
+{
+  "name": "loglark-ctf-portable",
+  "version": "1.0.0",
+  "description": "A portable CTF challenge that self-initializes.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.0",
+    "multer": "^1.4.5-lts.1",
+    "uuid": "^9.0.0"
+  }
+}
